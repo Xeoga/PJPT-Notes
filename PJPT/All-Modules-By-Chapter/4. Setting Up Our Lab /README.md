@@ -1,0 +1,2 @@
+## Setting Up Our Lab:
+Aici putem instala 2 produse de virtualizare VirtualBox/VMware. VMware deja este instalat si configuralt pe sistem de accea accesta o sa fie folosit pentru a ridica laboratoarele. 
