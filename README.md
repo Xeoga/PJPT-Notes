@@ -102,6 +102,10 @@ This section contains detailed walkthroughs of vulnerable machines and lab envir
 - [Development Environment Walkthrough](PJPT/Walkthrough/Dev_Walkthrough.md)
 - [Kioptrix Walkthrough](PJPT/Walkthrough/Kioptrix_Walkthrough.md)
 
+> 🚧 **Work in Progress**  
+> The demo reports included in this section are currently under development and will be finalized and expanded in future updates.  
+> They are intended to demonstrate the reporting structure and methodology used during security assessments.
+
 
 ## 📌 Disclaimer
 This repository is intended for **educational purposes only**.  
